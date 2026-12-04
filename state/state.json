@@ -14,9 +14,11 @@
   "SOLUSDT:inside_4h": 1794600000000,
   "ETHUSDT:inside_4h": 1796356800000,
   "SOLUSDT:long_hot": 1793344445.0571783,
-  "ETHUSDT:price_move": 1795247034.994779
+  "ETHUSDT:price_move": 1796427991.3789864,
+  "BTCUSDT:price_move": 1796427991.3789864,
+  "SOLUSDT:price_move": 1796427991.3789864
  },
- "last_digest_hour": "2026-12-04T16",
+ "last_digest_hour": "2026-12-04T23",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
