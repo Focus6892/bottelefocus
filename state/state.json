@@ -1,22 +1,22 @@
 {
  "trend": {
-  "BTCUSDT": "flat",
+  "BTCUSDT": "down",
   "ETHUSDT": "flat",
-  "SOLUSDT": "flat"
+  "SOLUSDT": "down"
  },
  "alerts": {
-  "BTCUSDT:inside_4h": 1795478400000,
+  "BTCUSDT:inside_4h": 1796356800000,
   "ETHUSDT:scalp:vp_limit": 1795118400000,
   "SOLUSDT:scalp:vp_limit": 1796076000000,
   "BTCUSDT:scalp:squeeze_1d": 1795942800000,
   "SOLUSDT:scalp:squeeze_1d": 1792594800000,
   "ETHUSDT:scalp:squeeze_1d": 1795942800000,
   "SOLUSDT:inside_4h": 1794600000000,
-  "ETHUSDT:inside_4h": 1795219200000,
+  "ETHUSDT:inside_4h": 1796356800000,
   "SOLUSDT:long_hot": 1793344445.0571783,
   "ETHUSDT:price_move": 1795247034.994779
  },
- "last_digest_hour": "2026-12-03T12",
+ "last_digest_hour": "2026-12-04T08",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
@@ -25,9 +25,9 @@
  "vp": {
   "BTCUSDT:vp_4h": "below",
   "BTCUSDT:vp_1d": "below",
-  "ETHUSDT:vp_4h": "below",
+  "ETHUSDT:vp_4h": "inside",
   "ETHUSDT:vp_1d": "below",
-  "SOLUSDT:vp_4h": "below",
+  "SOLUSDT:vp_4h": "inside",
   "SOLUSDT:vp_1d": "below"
  },
  "market_regime": "risk_off",
