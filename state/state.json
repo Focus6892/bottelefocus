@@ -1,7 +1,7 @@
 {
  "trend": {
   "BTCUSDT": "down",
-  "ETHUSDT": "flat",
+  "ETHUSDT": "down",
   "SOLUSDT": "down"
  },
  "alerts": {
@@ -16,9 +16,11 @@
   "SOLUSDT:long_hot": 1793344445.0571783,
   "ETHUSDT:price_move": 1796427991.3789864,
   "BTCUSDT:price_move": 1796427991.3789864,
-  "SOLUSDT:price_move": 1796427991.3789864
+  "SOLUSDT:price_move": 1796427991.3789864,
+  "BTCUSDT:atr_spike": 1796450549.4824698,
+  "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-04T23",
+ "last_digest_hour": "2026-12-05T06",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
@@ -27,7 +29,7 @@
  "vp": {
   "BTCUSDT:vp_4h": "below",
   "BTCUSDT:vp_1d": "below",
-  "ETHUSDT:vp_4h": "inside",
+  "ETHUSDT:vp_4h": "below",
   "ETHUSDT:vp_1d": "below",
   "SOLUSDT:vp_4h": "below",
   "SOLUSDT:vp_1d": "below"
