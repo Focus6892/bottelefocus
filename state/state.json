@@ -1,8 +1,8 @@
 {
  "trend": {
   "BTCUSDT": "down",
-  "ETHUSDT": "flat",
-  "SOLUSDT": "flat"
+  "ETHUSDT": "down",
+  "SOLUSDT": "down"
  },
  "alerts": {
   "BTCUSDT:inside_4h": 1796356800000,
@@ -20,7 +20,7 @@
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-07T11",
+ "last_digest_hour": "2026-12-08T01",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
@@ -29,10 +29,10 @@
  "vp": {
   "BTCUSDT:vp_4h": "inside",
   "BTCUSDT:vp_1d": "below",
-  "ETHUSDT:vp_4h": "inside",
-  "ETHUSDT:vp_1d": "below",
-  "SOLUSDT:vp_4h": "inside",
-  "SOLUSDT:vp_1d": "below"
+  "ETHUSDT:vp_4h": "below",
+  "ETHUSDT:vp_1d": "inside",
+  "SOLUSDT:vp_4h": "below",
+  "SOLUSDT:vp_1d": "inside"
  },
  "market_regime": "risk_off",
  "market_text": "Tiền rút về stablecoin, thị trường giảm hoặc chờ",
