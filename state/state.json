@@ -1,8 +1,8 @@
 {
  "trend": {
-  "BTCUSDT": "down",
-  "ETHUSDT": "down",
-  "SOLUSDT": "down"
+  "BTCUSDT": "flat",
+  "ETHUSDT": "flat",
+  "SOLUSDT": "flat"
  },
  "alerts": {
   "BTCUSDT:inside_4h": 1797206400000,
@@ -20,7 +20,7 @@
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-17T01",
+ "last_digest_hour": "2026-12-17T07",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
