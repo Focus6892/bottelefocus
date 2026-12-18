@@ -7,7 +7,7 @@
  "alerts": {
   "BTCUSDT:inside_4h": 1797206400000,
   "ETHUSDT:scalp:vp_limit": 1797530400000,
-  "SOLUSDT:scalp:vp_limit": 1797616800000,
+  "SOLUSDT:scalp:vp_limit": 1797631200000,
   "BTCUSDT:scalp:squeeze_1d": 1795942800000,
   "SOLUSDT:scalp:squeeze_1d": 1792594800000,
   "ETHUSDT:scalp:squeeze_1d": 1795942800000,
@@ -20,7 +20,7 @@
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-18T19",
+ "last_digest_hour": "2026-12-18T23",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
