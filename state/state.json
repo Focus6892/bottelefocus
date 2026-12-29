@@ -20,7 +20,7 @@
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-29T01",
+ "last_digest_hour": "2026-12-29T09",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
@@ -37,7 +37,7 @@
  "market_regime": "btc_season",
  "market_text": "Tiền vào BTC là chính, altcoin tăng yếu hơn hoặc giảm so với BTC",
  "reco": {
-  "BTCUSDT": "NGOÀI",
+  "BTCUSDT": "SHORT",
   "ETHUSDT": "SHORT",
   "SOLUSDT": "SHORT"
  }
