@@ -13,23 +13,23 @@
   "ETHUSDT:scalp:squeeze_1d": 1795942800000,
   "SOLUSDT:inside_4h": 1798603200000,
   "ETHUSDT:inside_4h": 1798488000000,
-  "SOLUSDT:long_hot": 1796527505.8499997,
+  "SOLUSDT:long_hot": 1798689245.7403028,
   "ETHUSDT:price_move": 1796527505.8499997,
   "BTCUSDT:price_move": 1798673875.7021263,
   "SOLUSDT:price_move": 1796427991.3789864,
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2026-12-30T23",
+ "last_digest_hour": "2026-12-31T03",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
   "SOLUSDT": "down"
  },
  "vp": {
-  "BTCUSDT:vp_4h": "inside",
+  "BTCUSDT:vp_4h": "above",
   "BTCUSDT:vp_1d": "inside",
-  "ETHUSDT:vp_4h": "inside",
+  "ETHUSDT:vp_4h": "above",
   "ETHUSDT:vp_1d": "inside",
   "SOLUSDT:vp_4h": "inside",
   "SOLUSDT:vp_1d": "inside"
