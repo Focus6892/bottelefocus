@@ -9,7 +9,7 @@
   "ETHUSDT:scalp:vp_limit": 1798668000000,
   "SOLUSDT:scalp:vp_limit": 1798815600000,
   "BTCUSDT:scalp:squeeze_1d": 1795942800000,
-  "SOLUSDT:scalp:squeeze_1d": 1792594800000,
+  "SOLUSDT:scalp:squeeze_1d": 1798837200000,
   "ETHUSDT:scalp:squeeze_1d": 1795942800000,
   "SOLUSDT:inside_4h": 1798603200000,
   "ETHUSDT:inside_4h": 1798488000000,
@@ -20,7 +20,7 @@
   "BTCUSDT:atr_spike": 1796527505.8499997,
   "SOLUSDT:atr_spike": 1796450549.4824698
  },
- "last_digest_hour": "2027-01-01T16",
+ "last_digest_hour": "2027-01-01T22",
  "trend_1d": {
   "BTCUSDT": "down",
   "ETHUSDT": "down",
@@ -34,11 +34,11 @@
   "SOLUSDT:vp_4h": "inside",
   "SOLUSDT:vp_1d": "inside"
  },
- "market_regime": "alt_season",
- "market_text": "Tiền rời stablecoin và BTC, chảy vào altcoin",
+ "market_regime": "risk_off",
+ "market_text": "Tiền rút về stablecoin, thị trường giảm hoặc chờ",
  "reco": {
   "BTCUSDT": "SHORT",
-  "ETHUSDT": "NGOÀI",
+  "ETHUSDT": "SHORT",
   "SOLUSDT": "SHORT"
  }
 }
